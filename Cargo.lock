@@ -1632,7 +1632,7 @@ dependencies = [
  "log",
  "simd_cesu8",
  "thiserror",
- "walkdir",
+ "walkdir 2.5.1",
  "windows-link",
 ]
 
@@ -1780,7 +1780,7 @@ dependencies = [
  "string_cache",
  "term",
  "unicode-xid",
- "walkdir",
+ "walkdir 2.5.1",
 ]
 
 [[package]]
@@ -3762,6 +3762,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "walkdir"
+version = "3.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d99cfc326f8bdfc7d9b8db9c2f02873a493eb56853f75a568893b4a9eaa843c2"
+dependencies = [
+ "cc",
+ "libc",
+ "same-file",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "want"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4151,7 +4163,7 @@ dependencies = [
  "shiin-engine",
  "shiin-policy",
  "shiin-schema",
- "walkdir",
+ "walkdir 3.1.1",
 ]
 
 [[package]]
